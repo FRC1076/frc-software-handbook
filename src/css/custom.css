@@ -1,0 +1,113 @@
+/**
+ * Custom CSS for FRC Software Handbook - PiHi Samurai Team 1076
+ */
+
+:root {
+  /* PiHi Samurai brand colors - Purple theme */
+  --ifm-color-primary: #7c3aed;
+  --ifm-color-primary-dark: #6d28d9;
+  --ifm-color-primary-darker: #5b21b6;
+  --ifm-color-primary-darkest: #4c1d95;
+  --ifm-color-primary-light: #8b5cf6;
+  --ifm-color-primary-lighter: #a78bfa;
+  --ifm-color-primary-lightest: #c4b5fd;
+  
+  /* Clean, professional typography */
+  --ifm-font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ifm-font-family-monospace: 'JetBrains Mono', Monaco, 'Cascadia Code', 'Roboto Mono', monospace;
+  
+  /* Code and syntax highlighting */
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(124, 58, 237, 0.1);
+  
+  /* Team branding accents */
+  --pihi-accent-color: #5b21b6;
+  --pihi-secondary-color: #64748b;
+}
+
+[data-theme='dark'] {
+  /* Dark theme with PiHi Samurai purple accents */
+  --ifm-color-primary: #a78bfa;
+  --ifm-color-primary-dark: #8b5cf6;
+  --ifm-color-primary-darker: #7c3aed;
+  --ifm-color-primary-darkest: #6d28d9;
+  --ifm-color-primary-light: #c4b5fd;
+  --ifm-color-primary-lighter: #ddd6fe;
+  --ifm-color-primary-lightest: #ede9fe;
+  --docusaurus-highlighted-code-line-bg: rgba(167, 139, 250, 0.2);
+  
+  /* Dark theme team accents */
+  --pihi-accent-color: #a78bfa;
+  --pihi-secondary-color: #94a3b8;
+}
+
+/* Code block enhancements */
+code {
+  border-radius: 0.2rem;
+}
+
+/* Custom styling for Java code blocks */
+.language-java {
+  font-size: 0.9rem;
+}
+
+/* PiHi Samurai team-themed admonitions */
+.theme-admonition-tip {
+  border-left-color: var(--pihi-accent-color);
+}
+
+.theme-admonition-warning {
+  border-left-color: #f59e0b;
+}
+
+.theme-admonition-note {
+  border-left-color: var(--pihi-secondary-color);
+}
+
+/* Team branding enhancements */
+.navbar__title {
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+/* Logo styling - invert colors for light mode */
+.navbar__logo img {
+  filter: invert(1) brightness(0) saturate(100%) sepia(100%) hue-rotate(280deg) brightness(0.3);
+  transition: filter 0.2s ease;
+}
+
+[data-theme='dark'] .navbar__logo img {
+  filter: none;
+}
+
+/* Footer styling with team colors */
+.footer--dark {
+  --ifm-footer-background-color: #1e293b;
+  --ifm-footer-color: #e2e8f0;
+}
+
+/* Clean button styling */
+.button--primary {
+  background: linear-gradient(135deg, var(--ifm-color-primary) 0%, var(--ifm-color-primary-dark) 100%);
+  border: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.button--primary:hover {
+  background: linear-gradient(135deg, var(--ifm-color-primary-dark) 0%, var(--ifm-color-primary-darker) 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.25);
+}
+
+/* Professional card styling */
+.card {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.15);
+  transform: translateY(-2px);
+}

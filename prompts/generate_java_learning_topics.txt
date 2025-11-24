@@ -1,0 +1,54 @@
+## run this in the 2025-bebop code repo
+Task: FRC Java Training Curriculum Research
+
+Objective: Analyze the provided FRC (FIRST Robotics Competition) robot codebase to identify all concepts, tools, and skills that students need to learn in order to build similar projects. Create a comprehensive curriculum outline organized by learning categories.
+
+Deliverables Required:
+1. Code Analysis Plan
+First, document your systematic approach for analyzing the repository, including:
+
+Which directories/files you'll examine
+What patterns and concepts you're looking for
+How you'll track dependencies and prerequisites
+
+2. Detailed Learning Requirements
+After analysis, provide a structured curriculum outline with these categories:
+A. Environment Setup
+
+Development tools needed (IDEs, build tools, version control)
+FRC-specific software (WPILib, vendor libraries, deployment tools)
+Hardware/simulator requirements
+
+B. Core Java Concepts
+
+Basic Java syntax and concepts used in the code
+Object-oriented programming patterns present
+Data structures and algorithms utilized
+Error handling and debugging approaches
+
+C. FRC-Specific Programming
+
+Robot framework concepts (commands, subsystems, etc.)
+Hardware interfacing (motors, sensors, controllers)
+Control theory implementations
+Competition-specific features (autonomous, teleop)
+
+D. Supporting Skills
+
+Version control practices observed
+Code organization and architecture patterns
+Testing approaches (if present)
+Documentation standards
+
+3. Prerequisites Mapping
+For each topic identified, note:
+
+What needs to be learned before it
+Recommended learning sequence
+
+Important Notes:
+
+DO NOT create tutorial content or lessons
+DO focus on identifying WHAT needs to be taught, not HOW to teach it
+
+Please begin by examining the repository structure and creating your analysis plan, then I will review it. After that you will proceed with the detailed review.
